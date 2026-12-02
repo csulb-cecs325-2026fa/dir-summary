@@ -1,0 +1,2 @@
+/sample/** -text
+/expected/manifest.tsv text eol=lf
